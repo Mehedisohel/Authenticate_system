@@ -1,100 +1,130 @@
 # Authentication System using Tkinter
 
-A simple GUI-based authentication system built with Python and Tkinter. Users can enter a username and password, and the application verifies the credentials before granting or denying access.
+A simple GUI-based Authentication System built with Python and Tkinter. This application allows users to enter a username and password and verifies the credentials before granting or denying access.
+
+## Preview
+
+This project demonstrates the basics of:
+- Tkinter GUI development
+- User input handling
+- Conditional authentication logic
+- Event-driven programming in Python
+
+---
 
 ## Features
 
-- Graphical User Interface (GUI) using Tkinter
-- Username and password authentication
-- Displays access status instantly
-- Simple and beginner-friendly Python project
+✅ Simple and user-friendly GUI
+
+✅ Username and password authentication
+
+✅ Instant access validation
+
+✅ Displays authentication result on screen
+
+✅ Beginner-friendly Python project
+
+---
 
 ## Technologies Used
 
 - Python 3
-- Tkinter
+- Tkinter (Python's built-in GUI library)
+
+---
 
 ## Project Structure
 
 ```text
-├── authentication.py
-├── README.md
-├── output1.png
-└── output2.png
+├── credential_check.py
+├── output1 - Copy.png
+├── output2 - Copy.png
+└── README.md
 ```
 
-## How It Works
+---
 
-The application checks the entered credentials against predefined usernames and passwords:
+## Authentication Credentials
+
+The application currently accepts the following credentials:
 
 | Username | Password |
 |----------|----------|
-| mehedi   | open     |
-| Admin    | admin    |
+| mehedi | open |
+| Admin | admin |
 
-If the credentials match, the application displays:
+---
 
-```text
-Access Granted
-```
+## How It Works
 
-Otherwise:
+1. User enters a username.
+2. User enters a password.
+3. Clicks the **Submit** button.
+4. The system verifies the credentials.
+5. Access is granted for valid credentials.
+6. Access is denied for invalid credentials.
 
-```text
-Access Denied
-```
-
-## Installation
-
-1. Clone the repository:
-
-```bash
-git clone <your-repository-url>
-```
-
-2. Navigate to the project directory:
-
-```bash
-cd <repository-name>
-```
-
-3. Run the program:
-
-```bash
-python authentication.py
-```
+---
 
 ## Screenshots
 
 ### Authentication Window
 
-![Authentication Window](output1.png)
+![Authentication Window](output1%20-%20Copy.png)
 
-### Successful Login
+### Access Granted
 
-![Successful Login](output2.png)
+![Access Granted](output2%20-%20Copy.png)
 
-## Code Overview
+---
 
-The authentication logic:
+## How to Run
 
-```python
-if ((username == 'mehedi' and password == 'open') or
-    (username == 'Admin' and password == 'admin')):
-    result_label.configure(text='Access Granted')
-else:
-    result_label.configure(text='Access Denied')
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/your-repository-name.git
 ```
+
+### Navigate to the Project Directory
+
+```bash
+cd your-repository-name
+```
+
+### Run the Program
+
+```bash
+python credential_check.py
+```
+
+---
 
 ## Future Improvements
 
 - Hide password using `show="*"`
-- Add multiple user accounts
+- Add user registration
 - Store credentials in a database
 - Implement password hashing
-- Add registration functionality
+- Add login attempt limits
+- Add Forgot Password functionality
+
+---
+
+## Learning Outcomes
+
+Through this project, you can learn:
+
+- Tkinter widgets
+- GUI layout using Grid
+- Event handling with buttons
+- Input validation
+- Conditional statements in Python
+
+---
 
 ## Author
 
-Mehedi Sohel
+**Mehedi Sohel**
 
+Python Tkinter Project
